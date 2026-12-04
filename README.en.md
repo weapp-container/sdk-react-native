@@ -5,23 +5,23 @@
 <a id="公开发行候选preview7"></a>
 ## Public distribution candidate: preview.7
 
-`0.1.0-preview.7.1` is published to npm, and its Android Maven dependency resolves anonymously. It remains a prerelease, with no stable version available. The iOS SDK archive referenced by the React Native Pod is unavailable, so the published release currently supports Android native builds only. iOS support depends on publication of the matching archive. See the [SDK release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md).
+`0.1.0-preview.7.2` is published to npm, and its Android Maven dependency resolves anonymously. It remains a prerelease, with no stable version available. The iOS SDK archive referenced by the React Native Pod is unavailable, so the published release currently supports Android native builds only. iOS support depends on publication of the matching archive. See the [SDK release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md).
 
-Version `0.1.0-preview.7.1` targets React Native 0.88 with the New Architecture, Android API 26+ / Java 17, and iOS 16+. Install the public preview:
+Version `0.1.0-preview.7.2` targets React Native 0.88 with the New Architecture, Android API 26+ / Java 17, and iOS 16+. Install the public preview:
 
 ```sh
-npm install @weapp-container/react-native@0.1.0-preview.7.1
+npm install @weapp-container/react-native@0.1.0-preview.7.2
 ```
 
-Android resolves `io.github.weapp-container:weapp-container-android:0.1.0-preview.7.1` from Maven Central. The npm package is installable, but its iOS Pod depends on an unavailable fixed SDK archive, so an iOS native build cannot complete. Use the current prerelease for Android only. Android installation needs no Rust or sibling SDK checkout.
+Android resolves `io.github.weapp-container:weapp-container-android:0.1.0-preview.7.2` from Maven Central. The npm package is installable, but its iOS Pod depends on an unavailable fixed SDK archive, so an iOS native build cannot complete. Use the current prerelease for Android only. Android installation needs no Rust or sibling SDK checkout.
 
 [Documentation](https://container.weapp.dev/en/docs/) · [Source builds](https://github.com/weapp-container/weapp-container/blob/main/docs/sdk-source-build.en.md) · [APIs and protocols](https://github.com/weapp-container/sdk-contract/blob/main/README.en.md)
 
 Embed a native mini-program container in React Native applications on Android and iOS, using a Fabric component and TurboModule. A TypeScript Controller handles packs, navigation, messages and session ownership.
 
-Package: `@weapp-container/react-native`; example and npm prerelease version: `0.1.0-preview.7.1`; native ABI: `1`. This repository contains the Apache-2.0 integration layer. Applications use the published prerelease and Android Maven dependency; source builds and archive preparation are SDK maintenance workflows.
+Package: `@weapp-container/react-native`; example and npm prerelease version: `0.1.0-preview.7.2`; native ABI: `1`. This repository contains the Apache-2.0 integration layer. Applications use the published prerelease and Android Maven dependency; source builds and archive preparation are SDK maintenance workflows.
 
-> Current source and the default public lock both use preview.7.1. Preparation reads `runtime-artifacts.0.1.0-preview.7.1.lock.json` by default; `runtime-artifacts.lock.json` retains historical preview.5.3 inputs only. Custom local archives still require a reviewed same-version lock selected with `--manifest`. The npm and Android Maven prereleases are public; the iOS native archive is not.
+> Current source and the default public lock both use preview.7.1. Preparation reads `runtime-artifacts.0.1.0-preview.7.2.lock.json` by default; `runtime-artifacts.lock.json` retains historical preview.5.3 inputs only. Custom local archives still require a reviewed same-version lock selected with `--manifest`. The npm and Android Maven prereleases are public; the iOS native archive is not.
 
 <a id="从当前源码开始"></a>
 ## Maintainer source builds
@@ -47,7 +47,7 @@ The published prerelease cannot currently build an iOS application because the m
 Install the published npm prerelease in your React Native application:
 
 ```sh
-npm install @weapp-container/react-native@0.1.0-preview.7.1
+npm install @weapp-container/react-native@0.1.0-preview.7.2
 ```
 
 Android resolves its native dependency from the public Maven artifact and can be built using the example below. The iOS Pod depends on an unavailable archive, so do not run `pod install` to integrate this prerelease on iOS. Enable only `arm64-v8a,x86_64` in Android.
@@ -156,7 +156,7 @@ Create an independent application with a test pack from that archive:
 
 ```sh
 node tools/create-consumer.mjs \
-  --package /absolute/new-sdk-packages/weapp-container-react-native-0.1.0-preview.7.1.tgz \
+  --package /absolute/new-sdk-packages/weapp-container-react-native-0.1.0-preview.7.2.tgz \
   --out /absolute/new-rn-consumer
 ```
 

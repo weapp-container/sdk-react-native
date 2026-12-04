@@ -8,9 +8,9 @@ Run the following from the standalone SDK root. `create-consumer.mjs` generates 
 
 ```sh
 mkdir -p /tmp/weapp-rn-package
-npm pack @weapp-container/react-native@0.1.0-preview.7.1 --pack-destination /tmp/weapp-rn-package
+npm pack @weapp-container/react-native@0.1.0-preview.7.2 --pack-destination /tmp/weapp-rn-package
 node tools/create-consumer.mjs \
-  --package /tmp/weapp-rn-package/weapp-container-react-native-0.1.0-preview.7.1.tgz \
+  --package /tmp/weapp-rn-package/weapp-container-react-native-0.1.0-preview.7.2.tgz \
   --out /tmp/weapp-rn-consumer
 cd /tmp/weapp-rn-consumer
 npx react-native run-android --deviceId <serial>

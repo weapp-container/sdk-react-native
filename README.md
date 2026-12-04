@@ -5,23 +5,23 @@
 <a id="public-distribution-candidate-preview7"></a>
 ## 公开发行候选：preview.7
 
-`0.1.0-preview.7.1` 已发布到 npm，Android Maven 依赖也可匿名解析。它仍是预览版，没有稳定版。当前 React Native iOS Pod 所依赖的 iOS SDK 归档 URL 不可用，因此已发布版本目前仅支持 Android 原生构建；iOS 支持需等待配套归档发布。发行渠道状态见[SDK 发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)。
+`0.1.0-preview.7.2` 已发布到 npm，Android Maven 依赖也可匿名解析。它仍是预览版，没有稳定版。当前 React Native iOS Pod 所依赖的 iOS SDK 归档 URL 不可用，因此已发布版本目前仅支持 Android 原生构建；iOS 支持需等待配套归档发布。发行渠道状态见[SDK 发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)。
 
-版本 `0.1.0-preview.7.1`；React Native 0.88 新架构，Android API 26+ / Java 17，iOS 16+。安装公开预览：
+版本 `0.1.0-preview.7.2`；React Native 0.88 新架构，Android API 26+ / Java 17，iOS 16+。安装公开预览：
 
 ```sh
-npm install @weapp-container/react-native@0.1.0-preview.7.1
+npm install @weapp-container/react-native@0.1.0-preview.7.2
 ```
 
-Android 从 Maven Central 获取 `io.github.weapp-container:weapp-container-android:0.1.0-preview.7.1`。npm 包可以安装，但其 iOS Pod 依赖的固定 SDK 归档当前不可用，不能完成 iOS 原生构建。普通应用应只在 Android 使用当前预览版；iOS 原生支持尚未发布。Android 普通安装无需 Rust 或兄弟 SDK checkout。
+Android 从 Maven Central 获取 `io.github.weapp-container:weapp-container-android:0.1.0-preview.7.2`。npm 包可以安装，但其 iOS Pod 依赖的固定 SDK 归档当前不可用，不能完成 iOS 原生构建。普通应用应只在 Android 使用当前预览版；iOS 原生支持尚未发布。Android 普通安装无需 Rust 或兄弟 SDK checkout。
 
 [开发文档](https://container.weapp.dev/docs/) · [源码构建](https://github.com/weapp-container/weapp-container/blob/main/docs/sdk-source-build.md) · [API 与协议](https://github.com/weapp-container/sdk-contract/blob/main/README.md)
 
 在 React Native 应用中嵌入原生小程序容器，支持 Android 与 iOS，使用 Fabric 组件和 TurboModule。通过 TypeScript Controller 加载 pack、导航、收发消息和管理会话。
 
-包名：`@weapp-container/react-native`；示例与 npm 预览版本：`0.1.0-preview.7.1`；原生 ABI：`1`。本仓库提供 Apache-2.0 许可的接入层。普通应用使用公开预览包和 Android Maven 依赖；源码构建与归档准备属于 SDK 维护流程。
+包名：`@weapp-container/react-native`；示例与 npm 预览版本：`0.1.0-preview.7.2`；原生 ABI：`1`。本仓库提供 Apache-2.0 许可的接入层。普通应用使用公开预览包和 Android Maven 依赖；源码构建与归档准备属于 SDK 维护流程。
 
-> 当前源码与默认公开锁均使用 preview.7.1。准备工具默认读取 `runtime-artifacts.0.1.0-preview.7.1.lock.json`；`runtime-artifacts.lock.json` 仅保留历史 preview.5.3 输入。自定义本地归档仍须通过 `--manifest` 指定同版本审核锁。npm 与 Android Maven 预览包已公开，iOS 原生归档尚未发布。
+> 当前源码与默认公开锁均使用 preview.7.1。准备工具默认读取 `runtime-artifacts.0.1.0-preview.7.2.lock.json`；`runtime-artifacts.lock.json` 仅保留历史 preview.5.3 输入。自定义本地归档仍须通过 `--manifest` 指定同版本审核锁。npm 与 Android Maven 预览包已公开，iOS 原生归档尚未发布。
 
 <a id="start-from-current-source"></a>
 ## 维护者源码构建
@@ -47,7 +47,7 @@ Android 从 Maven Central 获取 `io.github.weapp-container:weapp-container-andr
 在 React Native 应用中安装已发布的 npm 预览包：
 
 ```sh
-npm install @weapp-container/react-native@0.1.0-preview.7.1
+npm install @weapp-container/react-native@0.1.0-preview.7.2
 ```
 
 Android 使用公开 Maven 依赖并可按下方示例构建。当前预览的 iOS Pod 依赖归档尚不可用，因此不要在 iOS 上执行 `pod install` 来接入此版本。Android 应用只启用 `arm64-v8a,x86_64`。
@@ -156,7 +156,7 @@ node tools/package.mjs --out /absolute/new-sdk-packages \
 
 ```sh
 node tools/create-consumer.mjs \
-  --package /absolute/new-sdk-packages/weapp-container-react-native-0.1.0-preview.7.1.tgz \
+  --package /absolute/new-sdk-packages/weapp-container-react-native-0.1.0-preview.7.2.tgz \
   --out /absolute/new-rn-consumer
 ```
 
