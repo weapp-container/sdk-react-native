@@ -21,12 +21,12 @@ Android 从 Maven Central 获取 `io.github.weapp-container:weapp-container-andr
 
 包名：`@weapp-container/react-native`；示例与 npm 预览版本：`0.1.0-preview.7.2`；原生 ABI：`1`。本仓库提供 Apache-2.0 许可的接入层。普通应用使用公开预览包和 Android Maven 依赖；源码构建与归档准备属于 SDK 维护流程。
 
-> 当前源码与默认公开锁均使用 preview.7.1。准备工具默认读取 `runtime-artifacts.0.1.0-preview.7.2.lock.json`；`runtime-artifacts.lock.json` 仅保留历史 preview.5.3 输入。自定义本地归档仍须通过 `--manifest` 指定同版本审核锁。npm 与 Android Maven 预览包已公开，iOS 原生归档尚未发布。
+> 当前源码与默认公开锁均使用 preview.7.2。准备工具默认读取 `runtime-artifacts.0.1.0-preview.7.2.lock.json`；`runtime-artifacts.lock.json` 仅保留历史 preview.5.3 输入。自定义本地归档仍须通过 `--manifest` 指定同版本审核锁。npm 与 Android Maven 预览包已公开，iOS 原生归档尚未发布。
 
 <a id="start-from-current-source"></a>
 ## 维护者源码构建
 
-普通 Android 应用直接安装上面的 npm 包。只有维护 SDK、生成 iOS 配套原生依赖或更新发行清单时，才按[源码构建说明](https://github.com/weapp-container/weapp-container/blob/main/docs/sdk-source-build.md)准备源码和目标工具链。npm `.7.1` 与 Android Maven 依赖可获取，但 iOS Podspec 引用的 SDK 归档当前不可用。
+普通 Android 应用直接安装上面的 npm 包。只有维护 SDK、生成 iOS 配套原生依赖或更新发行清单时，才按[源码构建说明](https://github.com/weapp-container/weapp-container/blob/main/docs/sdk-source-build.md)准备源码和目标工具链。npm `.7.2` 与 Android Maven 依赖可获取，但 iOS Podspec 引用的 SDK 归档当前不可用。
 
 <a id="requirements"></a>
 ## 环境要求
@@ -167,7 +167,7 @@ node tools/create-consumer.mjs \
 
 | 现象 | 检查项 |
 | --- | --- |
-| 默认准备命令拒绝版本 | 确认使用当前 preview.7.1 公开锁；自定义 manifest 必须与包装层和归档一致 |
+| 默认准备命令拒绝版本 | 确认使用当前 preview.7.2 公开锁；自定义 manifest 必须与包装层和归档一致 |
 | 找不到 AAR / XCFramework | 先准备同版本原生 SDK；单独安装源码不会附带运行库 |
 | Android 链接或安装失败 | API 26+，仅启用 arm64-v8a、x86_64 |
 | 原生组件不可用 | 使用新架构，完成原生依赖准备、CocoaPods 安装和应用重新构建 |

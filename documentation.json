@@ -43,7 +43,7 @@
         "path": "PUBLIC-RELEASE.md"
       },
       "reviewedChineseSummary": "公开预览发行 0.1.0-preview.7.2",
-      "reviewedChineseSha256": "cb0d5bec5cdc0d58eb5bdec26816632aa3b3c149b05a4ea57caf6f8a99f3ed45",
+      "reviewedChineseSha256": "06135dadb39ef4871b2d54bd7b913b5002dfd2fdddaf51d14d2bc599881508b2",
       "legacyHeadingIds": []
     },
     {
@@ -56,7 +56,7 @@
         "path": "README.md"
       },
       "reviewedChineseSummary": "普通 React Native 用户使用 npm 和 Android Maven 预览包，iOS 不可用状态已明确",
-      "reviewedChineseSha256": "98b4a37660c97c92050628b8cdd0067f392a9f9470d4978696527dd30f281c16",
+      "reviewedChineseSha256": "620875b4ec31c7956b4f4952af8710a9b0056a1cc60c6eb68c9094bd8b13e281",
       "legacyHeadingIds": []
     },
     {
@@ -69,7 +69,7 @@
         "path": "example/README.md"
       },
       "reviewedChineseSummary": "React Native consumer 示例应用",
-      "reviewedChineseSha256": "361b80f0e16725d455481b28ed747e4c3c1e38a9ae62da92e975e06dc67194bf",
+      "reviewedChineseSha256": "55f089fa2fa16c7e0c33d9bfa160cfd3ee9a1149b22f634277b5415e494f4ff4",
       "legacyHeadingIds": []
     },
     {

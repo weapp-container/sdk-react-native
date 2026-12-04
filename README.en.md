@@ -21,12 +21,12 @@ Embed a native mini-program container in React Native applications on Android an
 
 Package: `@weapp-container/react-native`; example and npm prerelease version: `0.1.0-preview.7.2`; native ABI: `1`. This repository contains the Apache-2.0 integration layer. Applications use the published prerelease and Android Maven dependency; source builds and archive preparation are SDK maintenance workflows.
 
-> Current source and the default public lock both use preview.7.1. Preparation reads `runtime-artifacts.0.1.0-preview.7.2.lock.json` by default; `runtime-artifacts.lock.json` retains historical preview.5.3 inputs only. Custom local archives still require a reviewed same-version lock selected with `--manifest`. The npm and Android Maven prereleases are public; the iOS native archive is not.
+> Current source and the default public lock both use preview.7.2. Preparation reads `runtime-artifacts.0.1.0-preview.7.2.lock.json` by default; `runtime-artifacts.lock.json` retains historical preview.5.3 inputs only. Custom local archives still require a reviewed same-version lock selected with `--manifest`. The npm and Android Maven prereleases are public; the iOS native archive is not.
 
 <a id="从当前源码开始"></a>
 ## Maintainer source builds
 
-Normal Android applications should install the npm package above. SDK maintainers generating the iOS native dependency or updating release manifests should follow the [source build guide](https://github.com/weapp-container/weapp-container/blob/main/docs/sdk-source-build.en.md) from a prepared checkout. The npm `.7.1` package and Android Maven dependency are available, while the SDK archive referenced by the iOS Podspec is unavailable.
+Normal Android applications should install the npm package above. SDK maintainers generating the iOS native dependency or updating release manifests should follow the [source build guide](https://github.com/weapp-container/weapp-container/blob/main/docs/sdk-source-build.en.md) from a prepared checkout. The npm `.7.2` package and Android Maven dependency are available, while the SDK archive referenced by the iOS Podspec is unavailable.
 
 <a id="环境要求"></a>
 ## Requirements
@@ -167,7 +167,7 @@ The generator uses a pinned React Native template, installs the SDK and prepares
 
 | Symptom | Check |
 | --- | --- |
-| Default preparation rejects the version | Use the current preview.7.1 public lock; a custom manifest must match the wrapper and archives |
+| Default preparation rejects the version | Use the current preview.7.2 public lock; a custom manifest must match the wrapper and archives |
 | Missing AAR / XCFramework | Prepare matching native SDKs; a source checkout does not include the runtime |
 | Android linking or installation fails | API 26+, arm64-v8a and x86_64 only |
 | Native component is unavailable | Use the new architecture, prepare native dependencies, install CocoaPods and rebuild |
