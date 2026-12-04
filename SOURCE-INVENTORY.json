@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "sdkVersion": "0.1.0-preview.7.1",
-  "sourceFilesSha256": "9b1dc64c1c3df52cd99a4c9005bde540d22447ef241c1f2b0ffb966822d8ca78",
-  "review": "Record stable and preview publication channel behavior in the release tooling",
+  "sdkVersion": "0.1.0-preview.7.2",
+  "sourceFilesSha256": "2b241bd9725a921268f8074a51189cde567fada974fb7b102c0982e092c1bc92",
+  "review": "Pin the public preview 7.2 runtime release",
   "scope": "Current reviewed SDK wrapper source bytes only; this inventory is not build, artifact, device or parity acceptance evidence.",
   "historicalOrigin": {
     "path": "ORIGIN.json",
@@ -95,26 +95,26 @@
     },
     {
       "path": "PUBLIC-RELEASE.en.md",
-      "sha256": "28fce06c9aa3c59ecfca1cbd14dcbda2bf05fe1e8dcb38bb63565ec81c0687d1",
+      "sha256": "29012559a4d0d637369429571aa4b7fc08aa0ecf6b96ded880137ccf1fb5c61f",
       "size": 3495,
       "mode": "100644"
     },
     {
       "path": "PUBLIC-RELEASE.md",
-      "sha256": "cb0d5bec5cdc0d58eb5bdec26816632aa3b3c149b05a4ea57caf6f8a99f3ed45",
+      "sha256": "06135dadb39ef4871b2d54bd7b913b5002dfd2fdddaf51d14d2bc599881508b2",
       "size": 3191,
       "mode": "100644"
     },
     {
       "path": "README.en.md",
-      "sha256": "f3aa7ee494492e43d11eda4730d256f4a31d5694a7810dc03c04432cdb584c38",
-      "size": 13453,
+      "sha256": "78d51f033f8f990a94cfc839bb8b605c48287168056e061e26016df27a328e59",
+      "size": 12465,
       "mode": "100644"
     },
     {
       "path": "README.md",
-      "sha256": "c69c2174e843c9a38ad46aa168c66a1bfff7aeca5476a4f91db120590d058392",
-      "size": 12190,
+      "sha256": "620875b4ec31c7956b4f4952af8710a9b0056a1cc60c6eb68c9094bd8b13e281",
+      "size": 11213,
       "mode": "100644"
     },
     {
@@ -125,7 +125,7 @@
     },
     {
       "path": "android/build.gradle",
-      "sha256": "2be791e30d96aee0d561e773828e7f00e2516a039f360090d78f43672d93c048",
+      "sha256": "9b95295faa9561eaaa4bc408908b2e7dfe7b47da2559c2a85007b7b3009760d3",
       "size": 1831,
       "mode": "100644"
     },
@@ -155,8 +155,8 @@
     },
     {
       "path": "documentation.json",
-      "sha256": "66839e9f5b52ee2431db672d58bbd2d863309682d4e120d30fbd27afc7102263",
-      "size": 3373,
+      "sha256": "fea11117e6f0c181b5ee9aaa2ec3a57a52c616ffe2ebc623e914fa1c73aa2edd",
+      "size": 3430,
       "mode": "100644"
     },
     {
@@ -179,13 +179,13 @@
     },
     {
       "path": "example/README.en.md",
-      "sha256": "318e73a12895e7b6df17af11a45bde30d97429c7b28874d36d2907255d712afb",
+      "sha256": "b4f9549e6035c5ebb328de8c43272a3b9000c80e617f6905989c0833cca9e8a7",
       "size": 1774,
       "mode": "100644"
     },
     {
       "path": "example/README.md",
-      "sha256": "361b80f0e16725d455481b28ed747e4c3c1e38a9ae62da92e975e06dc67194bf",
+      "sha256": "55f089fa2fa16c7e0c33d9bfa160cfd3ee9a1149b22f634277b5415e494f4ff4",
       "size": 1732,
       "mode": "100644"
     },
@@ -263,7 +263,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "2101daf1057b22a6b643b117ec05eeb69c8435041020b616f0d0396a2fdcbf77",
+      "sha256": "c7e0eb3a5845c5547f4fd2a3048927b07654716b7b3d975f2e9dc03785154eed",
       "size": 2142,
       "mode": "100644"
     },
@@ -282,6 +282,12 @@
     {
       "path": "runtime-artifacts.0.1.0-preview.7.1.lock.json",
       "sha256": "9545f9922a1f9658d1ff724d78296f1434f3b20475ac9fd1afdfbaf7addb3e93",
+      "size": 3377,
+      "mode": "100644"
+    },
+    {
+      "path": "runtime-artifacts.0.1.0-preview.7.2.lock.json",
+      "sha256": "a18d56e418cd775ae2a9f8de91849f0ee48743bab93f34ef38f918cdcd9b3e3a",
       "size": 3377,
       "mode": "100644"
     },
@@ -335,7 +341,7 @@
     },
     {
       "path": "tests/package-inputs.test.mjs",
-      "sha256": "faea68e3a6501c749119daa930b12a66b0ec71a379c2985454f0adc55973cddf",
+      "sha256": "d2945ae5e6bbc3df3d2c94fec4111c6d66b2e030df4a8555d5aafced0c608917",
       "size": 5061,
       "mode": "100644"
     },
@@ -347,7 +353,7 @@
     },
     {
       "path": "tests/public-release.test.mjs",
-      "sha256": "1638828a0e0250fe76d61dc4723b45b12d70345af1e9d27efb37c61d9a2b3d6a",
+      "sha256": "1a249847315aa71407440532d63e43fe6327f6fe904378528657569164c8cbcb",
       "size": 3187,
       "mode": "100644"
     },
@@ -359,7 +365,7 @@
     },
     {
       "path": "tests/source-contract.test.mjs",
-      "sha256": "d67ad4f6691e7b461816464d726e937ebec02d2e14067e7ceaef1a50986aa1d0",
+      "sha256": "d3751f475838d6911a0c00fe2d7b8a548bc5b5e02ebb38543b198caca8f64828",
       "size": 8216,
       "mode": "100644"
     },
@@ -461,7 +467,7 @@
     },
     {
       "path": "tools/package-inputs.mjs",
-      "sha256": "85a7516f7c48367c290bbbf73f4e747a22ea0322a01d56e5eff9b212c15e4f50",
+      "sha256": "26e1bdfd15dab70ab28ed44647bc7c850c4ca414dd4c36f862595a367bf0a14e",
       "size": 2986,
       "mode": "100644"
     },
@@ -479,7 +485,7 @@
     },
     {
       "path": "tools/prepare-native.mjs",
-      "sha256": "09bcd977715062c2d4cb1cde5e0eac484beaf41f5683ddfc10db499cd29959b0",
+      "sha256": "618e0e29dea4b5831e9aa3cb3d21c65270b4dce97698e8d66e0135a2119c3841",
       "size": 3245,
       "mode": "100644"
     },
@@ -497,7 +503,7 @@
     },
     {
       "path": "tools/runtime-artifacts.mjs",
-      "sha256": "82db4744cde46ae181fac4c18806faf75d67c1397fe1dd2163bc461af5107ac4",
+      "sha256": "8500c657b5e5fb36ab855a7db75bbfaccead50bf248acc824cd75b79d7b27f36",
       "size": 21312,
       "mode": "100644"
     },
@@ -527,7 +533,7 @@
     },
     {
       "path": "tools/verify-native.mjs",
-      "sha256": "76d249c3259502b2d233abd1d2e33ec3d8d259d9c9482381d0e0dd839011211b",
+      "sha256": "47dce2ef7fcb0eec1aa43d10bb15bc97d3fbe631f5d81f1c606fa206930e26ef",
       "size": 4129,
       "mode": "100644"
     },
